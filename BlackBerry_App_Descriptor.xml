@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BlackBerryProperties version="1.0">
+	<application-icon>res/doraemon_icon_80.png</application-icon>
+	<general>
+		<title>Doraemon Terminal</title>
+		<version>2.0.0</version>
+		<vendor>Allen Dior</vendor>
+		<description>A native BlackBerry OS 7.1 terminal client for a personal AI companion, built for the Bold 9900</description>
+		<type>cldc</type>
+	</general>
+	<application>
+		<packages>
+			<package1 mainMIDlet="false" title="DoraemonTerminal">
+				<entry-point-class>com.doraemon.terminal.DoraemonApp</entry-point-class>
+			</package1>
+		</packages>
+	</application>
+	<permissions>
+		<permission granted="true">wifi_local_area_network</permission>
+		<permission granted="true">internet</permission>
+		<permission granted="true">local_connection</permission>
+	</permissions>
+	<debug>
+		<output-file-name>DoraemonTerminal.jad</output-file-name>
+	</debug>
+</BlackBerryProperties>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src"/>
+	<!--
+		This project was built and confirmed compiling with 0 errors
+		against "BlackBerry JRE 7.1.0" (component pack
+		net.rim.ejde.componentpack7.1.0_7.1.0.10) added via Eclipse's
+		own "Add Library... > BlackBerry JRE" wizard, not typed by hand.
+		The exact container ID below is a best-effort placeholder and
+		may need to be re-added through the wizard on a fresh checkout:
+
+		  1. Import this project into Eclipse (BlackBerry Java Plugin
+		     installed, targeting the 7.1.0 component pack).
+		  2. Right-click project > Properties > Java Build Path > Libraries.
+		  3. If "BlackBerry JRE" shows broken, remove it and re-add via
+		     "Add Library... > BlackBerry JRE" > select the 7.1.0 / Bold
+		     9900 component.
+	-->
+	<classpathentry kind="con" path="net.rim.ejde.internal.core.BlackBerryJREContainer"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>doraemon-terminal</name>
+	<comment>Doraemon Terminal - a native BlackBerry OS 7.1 AI companion client for the Bold 9900</comment>
+	<projects>
+	</projects>
+	<buildSpec>
+		<buildCommand>
+			<name>net.rim.ejde.internal.core.blackberryBuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+	<natures>
+		<nature>net.rim.ejde.internal.core.blackberryNature</nature>
+	</natures>
+</projectDescription>

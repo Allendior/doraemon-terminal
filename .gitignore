@@ -1,0 +1,15 @@
+# Eclipse / BlackBerry JDE build output and workspace metadata
+bin/
+deliverables/
+.settings/
+.metadata/
+*.cod
+*.csl
+*.jad
+*.debug
+*.jdp
+*.jdw
+
+# OS cruft
+.DS_Store
+Thumbs.db
